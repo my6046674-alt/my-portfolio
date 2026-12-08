@@ -7,7 +7,6 @@ export default function OverlayMenu({ isOpen, onClose }) {
     "Home",
     "About",
     "Skills",
-    "Projects",
     "Experience",
     "Contact",
   ];
